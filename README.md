@@ -8,34 +8,29 @@ Based in Mardan, Pakistan, I help small businesses look professional, trustworth
 - **271+ completed design projects**
 - **204 client reviews**
 - **100% on-time delivery**
-- **4.9★ average rating**
+- **4.7★ average rating**
 
-## Services and starting prices
+## Services and prices
 
-| Service | Starting price |
+| Service | Price |
 | --- | ---: |
-| Logo design | $25 |
-| Flyer / leaflet design | $20 |
-| Business card design | $10 |
-| Packaging design | $60 |
-| Label design | $25 |
-| Brochure design | $35 |
-| Social media post design | $10 |
-| Menu design | $35 |
-| Banner design | $15 |
-| Book cover design | $30 |
+| Packaging design | US$40 |
+| Logo design | US$20 |
+| Flyer design | US$20 |
+| Catalogue design | US$100 |
+| Social media designs — 5 posts | US$20 |
+| Social media designs — 10 posts | US$35 |
+| Social media designs — 20 posts | US$60 |
+| Photo editing | US$15 |
+| Vector tracing | US$15 |
+| T-shirt design | US$20 |
+| Stationery design | On request |
 
-### Popular packages
-
-- **Starter — $49:** logo, business card and 5 social media posts
-- **Growth — $119:** logo, business card, flyer, brochure and 10 social media posts
-- **Pro — $249:** full brand identity, packaging, brochure, menu and 20 social media posts
-
-*Prices are starting points. Final quotes depend on scope, revisions and delivery time. All design work includes print-ready files where applicable.*
+*Final quotes depend on scope, revisions and delivery time. Print-ready files are included where applicable.*
 
 ## What I design
 
-Packaging and labels · Logos and brand identity · Flyers and leaflets · Brochures · Business cards · Menus · Banners · Social media graphics · Book covers
+Packaging · Logos and brand design · Flyers · Catalogues · Social media graphics · Photo editing · Vector tracing · T-shirt designs · Stationery
 
 ## Tools
 
@@ -50,7 +45,7 @@ Adobe Illustrator · Adobe Photoshop · Adobe InDesign · CorelDRAW
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/graphicxpert313) · [Behance](https://www.behance.net/graphicxpert313) · [Instagram](https://www.instagram.com/graphicxpert313) · [Facebook](https://www.facebook.com/graphicxpert313) · [YouTube](https://www.youtube.com/@graphicxpert313)
+[Behance](https://www.behance.net/graphicxpert313) · [Instagram](https://www.instagram.com/graphicxpert313) · [Facebook](https://www.facebook.com/graphicxpert313) · [YouTube](https://www.youtube.com/@graphicxpert313)
 
 ---
 
