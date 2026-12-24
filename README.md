@@ -28,6 +28,20 @@ Based in Mardan, Pakistan, I help small businesses look professional, trustworth
 
 *Final quotes depend on scope, revisions and delivery time. Print-ready files are included where applicable.*
 
+## Selected artwork
+
+Real design work from [graphicxpert313.co.uk](https://graphicxpert313.co.uk) — select an image to view the service page.
+
+| Packaging design | Logo design |
+| --- | --- |
+| [![Premium beard oil label packaging design](https://graphicxpert313.co.uk/assets/work/packaging-beard-oil.jpg)](https://graphicxpert313.co.uk/packaging-design/) | [![Real estate logo design](https://graphicxpert313.co.uk/assets/work/logo-realtor.jpg)](https://graphicxpert313.co.uk/logo-design/) |
+| [Packaging design](https://graphicxpert313.co.uk/packaging-design/) | [Logo design](https://graphicxpert313.co.uk/logo-design/) |
+
+| Flyer design | Catalogue design |
+| --- | --- |
+| [![Real estate agent flyer design](https://graphicxpert313.co.uk/assets/work/flyer-realtor.jpg)](https://graphicxpert313.co.uk/flyer-design/) | [![Product catalogue design](https://graphicxpert313.co.uk/assets/work/catalogue-cosmetics.jpg)](https://graphicxpert313.co.uk/catalogue-design/) |
+| [Flyer design](https://graphicxpert313.co.uk/flyer-design/) | [Catalogue design](https://graphicxpert313.co.uk/catalogue-design/) |
+
 ## What I design
 
 Packaging · Logos and brand design · Flyers · Catalogues · Social media graphics · Photo editing · Vector tracing · T-shirt designs · Stationery
